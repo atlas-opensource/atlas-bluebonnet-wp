@@ -36,7 +36,7 @@ Recommended first version:
   - Payment providers
   - Email/SMS/push notifications
 
-The loading network is outside the app's trust boundary. It is a separate legal and technical entity operating where the worker performs the task. Its equipment collects worker or employee information and connects independently to the WAN. Neither the app frontend nor the app backend has network access, credentials, administrative control, command capability, or a direct integration with the loading network.
+The loading network (networks which constitute the behavioral data sources, audio sources and video sources of P(n), Aperture of Science and Labor Management respectively) is outside the app's trust boundary. It is a separate legal and technical entity operating where the worker performs the task. Its equipment collects worker or employee information and connects independently to the WAN. Neither the app frontend nor the app backend has network access, credentials, administrative control, command capability, or a direct integration with the loading network.
 
 The loading network may independently publish signed or otherwise attributable records to a public blockchain, an indexing service, or another WAN-accessible data provider. The app backend can only query those externally published records through read-only provider adapters, subject to the provider's access terms. It must not assume that a record exists, is complete, or was produced honestly merely because it is publicly visible.
 
