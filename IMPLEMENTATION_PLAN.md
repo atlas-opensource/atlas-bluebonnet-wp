@@ -32,6 +32,7 @@ Recommended first version:
 - Provider adapters for:
   - Blockchain/indexing services
   - Market data
+  - Audio / video services
   - Payment providers
   - Email/SMS/push notifications
 
