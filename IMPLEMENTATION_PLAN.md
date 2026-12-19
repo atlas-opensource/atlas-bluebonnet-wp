@@ -14,7 +14,7 @@ Build an initial MVP around:
   - Labor Management
   - Aperture of Science
   - Parameter (n)
-- Employer approval and worker payout
+- Employer approval and worker paycheck
 - Notifications and audit history
 
 Defer direct blockchain payments. Blockchain data should initially be used as verification evidence, while fiat payouts are handled through a regulated payment provider.
