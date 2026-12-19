@@ -11,7 +11,9 @@ Build an initial MVP around:
 - A trusted server assigning work
 - Workers accepting and completing assignments
 - External verification of completion
-- - Test
+  - Labor Management
+  - Aperture of Science
+  - Parameter (n)
 - Employer approval and worker payout
 - Notifications and audit history
 
