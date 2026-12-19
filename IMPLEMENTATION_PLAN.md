@@ -28,7 +28,7 @@ Recommended first version:
 - Backend API for all state transitions
 - PostgreSQL for users, jobs, verification, payments, and audit records
 - Background job queue for blockchain lookups, AI analysis, notifications, and payment retries
-- Object storage for large metadata evidence
+- Object storage for large metadata, audio and video evidence
 - Provider adapters for:
   - Blockchain/indexing services
   - Market data
