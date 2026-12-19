@@ -10,7 +10,7 @@ Build an initial MVP around:
 - Workers registering and setting availability
 - A trusted server assigning work
 - Workers accepting and completing assignments
-- External verification of completion
+- External data sources used as means of verification of completion
   - Labor Management
   - Aperture of Science
   - Parameter (n)
